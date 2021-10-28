@@ -33,9 +33,6 @@ Events and how you can check for Input events
 
 #### Collision
 
-
-***
-
 #### Forces
 
 
