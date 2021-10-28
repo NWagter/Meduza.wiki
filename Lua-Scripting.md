@@ -1,5 +1,3 @@
-# Lua Scripting
-
 Meduza Supports Lua Scripting here you can find how to use the LUA API provided by Meduza.
 
 ### Entities
