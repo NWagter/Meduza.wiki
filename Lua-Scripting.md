@@ -12,6 +12,8 @@ Events and how you can check for Input events
 
 ##### Keys
 
+### Graphics
+
 ### Math
 
 ### Physics
