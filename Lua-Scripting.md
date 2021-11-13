@@ -6,6 +6,27 @@ Meduza Supports Lua Scripting here you can find how to use the LUA API provided 
 
 Entities are a big part of how the code structure of Meduza works so we provide some functions to interact with them.
 
+
+Destroying an Entity can be done by using the following functio
+
+_DestroyEntity(EntityID)
+
+Example for destroying the playerEntity
+
+`_DestroyEntity(PlayerId)`
+
+
+Fetching EntityID by name can be done, by using the following function
+
+_GetEntityByName(string)
+
+Example when catching the player Entity
+
+`player = _GetEntityByName("Player")`
+
+
+
+
 ***
 
 ### Events
