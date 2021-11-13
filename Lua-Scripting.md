@@ -16,13 +16,13 @@ Example for destroying the playerEntity
 `_DestroyEntity(PlayerId)`
 
 
-Fetching EntityID by name can be done, by using the following function
+`Fetching EntityID by name can be done, by using the following function`
 
-_GetEntityByName(string)
+`_GetEntityByName(string)`
 
-Example when catching the player Entity
+`Example when catching the player Entity`
 
-`player = _GetEntityByName("Player")`
+``player = _GetEntityByName("Player")``
 
 
 
